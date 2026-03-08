@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c01497b97b212aa41a3cbce73505740f, type: 3}
+  m_Name: Fox
+  m_EditorClassIdentifier: Assembly-CSharp::Ecosystem.Species.SpeciesDefinition
+  speciesName: 
+  agentType: 0
+  diet: 0
+  litterSize: 1
+  baseSpeed: 3
+  basePerceptionRange: 10
+  baseFovAngle: 180
+  baseMetabolism: 1
+  baseFertility: 1
+  baseGestationTime: 15
+  baseLifespan: 180
+  baseSize: 1
+  baseMutationRate: 0.05
+  initialVariance: 0.2
+  hungerRate: 0.008
+  thirstRate: 0.012
+  fatigueRate: 0.004
+  reproductionUrgeRate: 0.006
